@@ -47,7 +47,7 @@ export default function LocationsPage() {
             transition={{ duration: 0.8 }}
             className="text-center"
           >
-            <h1 className="text-6xl md:text-8xl font-bold mb-6">FIND US</h1>
+            <h1 className="text-6xl md:text-8xl font-bold mb-6 tracking-tight">FIND US</h1>
             <p className="text-2xl font-sriracha text-brand-gray">
               Three locations across Prague
             </p>
@@ -124,7 +124,7 @@ export default function LocationsPage() {
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
           >
-            <h2 className="text-4xl font-bold mb-6">VISIT US TODAY</h2>
+            <h2 className="text-4xl font-bold mb-6 tracking-tight">VISIT US TODAY</h2>
             <p className="text-xl font-sriracha text-brand-gray mb-8">
               No reservation needed - walk-ins welcome!
             </p>
