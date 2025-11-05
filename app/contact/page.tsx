@@ -40,7 +40,7 @@ export default function ContactPage() {
             transition={{ duration: 0.8 }}
             className="text-center"
           >
-            <h1 className="text-6xl md:text-8xl font-bold mb-6">CONTACT US</h1>
+            <h1 className="text-6xl md:text-8xl font-bold mb-6 tracking-tight">CONTACT US</h1>
             <p className="text-2xl font-sriracha text-brand-gray">
               We&apos;d love to hear from you
             </p>

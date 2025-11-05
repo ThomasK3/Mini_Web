@@ -24,7 +24,7 @@ export default function HomePage() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
           >
-            <h1 className="text-7xl md:text-9xl font-bold mb-6 tracking-wider">
+            <h1 className="text-7xl md:text-9xl font-bold mb-6 tracking-tight">
               BABRYZE
             </h1>
             <p className="text-2xl md:text-4xl font-sriracha mb-8 text-brand-gray">
@@ -72,7 +72,7 @@ export default function HomePage() {
             transition={{ duration: 0.8 }}
             className="text-center mb-16"
           >
-            <h2 className="text-5xl md:text-6xl font-bold mb-4">OUR SPECIALTIES</h2>
+            <h2 className="text-5xl md:text-6xl font-bold mb-4 tracking-tight">OUR SPECIALTIES</h2>
             <p className="text-xl text-brand-gray">Authentic Korean flavors in the heart of Prague</p>
           </motion.div>
 
@@ -121,7 +121,7 @@ export default function HomePage() {
             transition={{ duration: 0.8 }}
             className="text-center mb-16"
           >
-            <h2 className="text-5xl md:text-6xl font-bold mb-4">WHY BABRYZE?</h2>
+            <h2 className="text-5xl md:text-6xl font-bold mb-4 tracking-tight">WHY BABRYZE?</h2>
           </motion.div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-12 max-w-5xl mx-auto">
@@ -164,7 +164,7 @@ export default function HomePage() {
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
           >
-            <h2 className="text-5xl md:text-6xl font-bold mb-6">READY TO DINE?</h2>
+            <h2 className="text-5xl md:text-6xl font-bold mb-6 tracking-tight">READY TO DINE?</h2>
             <p className="text-2xl font-sriracha mb-12 text-brand-gray">
               Visit us at one of our Prague locations
             </p>

@@ -32,7 +32,7 @@ export default function AboutPage() {
             transition={{ duration: 0.8 }}
             className="text-center"
           >
-            <h1 className="text-6xl md:text-8xl font-bold mb-6">ABOUT US</h1>
+            <h1 className="text-6xl md:text-8xl font-bold mb-6 tracking-tight">ABOUT US</h1>
             <p className="text-2xl font-sriracha text-brand-gray">
               Bringing authentic Korean flavors to Prague
             </p>
@@ -50,7 +50,7 @@ export default function AboutPage() {
               viewport={{ once: true }}
               transition={{ duration: 0.8 }}
             >
-              <h2 className="text-5xl font-bold mb-8 text-center">OUR STORY</h2>
+              <h2 className="text-5xl font-bold mb-8 text-center tracking-tight">OUR STORY</h2>
               <div className="space-y-6 text-lg text-brand-gray leading-relaxed">
                 <p>
                   Babryze is a Korean restaurant operating in Prague with multiple locations across the city -
@@ -85,7 +85,7 @@ export default function AboutPage() {
             transition={{ duration: 0.8 }}
             className="text-center mb-16"
           >
-            <h2 className="text-5xl font-bold mb-4">OUR VALUES</h2>
+            <h2 className="text-5xl font-bold mb-4 tracking-tight">OUR VALUES</h2>
             <p className="text-xl">What makes Babryze special</p>
           </motion.div>
 
@@ -118,7 +118,7 @@ export default function AboutPage() {
               viewport={{ once: true }}
               transition={{ duration: 0.8 }}
             >
-              <h2 className="text-5xl font-bold mb-8">OUR AESTHETIC</h2>
+              <h2 className="text-5xl font-bold mb-8 tracking-tight">OUR AESTHETIC</h2>
               <div className="grid grid-cols-2 md:grid-cols-3 gap-6">
                 {[
                   "Minimalist & Clean",
@@ -153,7 +153,7 @@ export default function AboutPage() {
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
           >
-            <h2 className="text-4xl font-bold mb-6">JOIN US FOR A MEAL</h2>
+            <h2 className="text-4xl font-bold mb-6 tracking-tight">JOIN US FOR A MEAL</h2>
             <p className="text-xl font-sriracha text-brand-gray mb-8">
               Experience the authentic taste of Korea in Prague
             </p>
